@@ -1,3 +1,0 @@
-**BskyMood** é uma aplicação web desenvolvida em Python com Streamlit, voltada para coleta em tempo real de publicações ("_skeets_") da rede social Bluesky por meio de sua API _Firehose_. Após a coleta, realiza análise de sentimentos nas publicações textuais, classificando cada uma como positiva, negativa ou neutra. Os resultados são apresentados em uma interface amigável e podem ser exportados em formato JSON.
-
-O principal objetivo do BskyMood é fornecer uma ferramenta para monitoramento e análise do “humor” nas conversas do Bluesky, suportando postagens em inglês, português e espanhol.
