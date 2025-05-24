@@ -1,4 +1,4 @@
-## `BskyDataCollectorApp`
+
 Esta é a classe principal que encapsula toda a lógica da aplicação e os elementos da interface do utilizador do Streamlit.
 
 **Inicialização (`__init__`):**
